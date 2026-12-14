@@ -9,8 +9,14 @@ function App() {
     <>
       <Header />
       <main>
-        <Gallery />
-        <ProductInfo />
+        {/* Galería e información, lado a lado en pantallas grandes */}
+        <section
+          id="producto"
+          className="mx-auto grid max-w-6xl gap-8 px-4 py-8 sm:px-6 lg:grid-cols-2 lg:gap-12"
+        >
+          <Gallery />
+          <ProductInfo />
+        </section>
         <Specs />
         <Reviews />
       </main>
