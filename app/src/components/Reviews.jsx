@@ -35,7 +35,7 @@ function Reviews() {
           {opiniones.map((opinion) => (
             <article
               key={opinion.autor}
-              className="flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-5 shadow-sm hover:-translate-y-1 hover:shadow-md"
+              className="flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-md"
             >
               <Estrellas valor={opinion.valoracion} />
               <h3 className="font-semibold text-slate-900">{opinion.titulo}</h3>

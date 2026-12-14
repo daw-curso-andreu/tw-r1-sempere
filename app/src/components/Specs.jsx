@@ -31,7 +31,7 @@ function Specs() {
             </thead>
             <tbody className="divide-y divide-slate-200">
               {especificaciones.map((fila) => (
-                <tr key={fila.caracteristica} className="odd:bg-white even:bg-slate-50 hover:bg-indigo-50">
+                <tr key={fila.caracteristica} className="transition duration-200 odd:bg-white even:bg-slate-50 hover:bg-indigo-50">
                   <th scope="row" className="w-2/5 px-4 py-3 font-medium text-slate-900 sm:px-6">
                     {fila.caracteristica}
                   </th>

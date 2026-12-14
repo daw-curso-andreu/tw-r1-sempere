@@ -29,7 +29,7 @@ function Gallery() {
               onClick={() => setSeleccionada(indice)}
               aria-label={`Ver imagen ${indice + 1}`}
               aria-pressed={indice === seleccionada}
-              className={`block w-full overflow-hidden rounded-lg border-2 hover:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 ${
+              className={`block w-full overflow-hidden rounded-lg border-2 transition duration-200 hover:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 ${
                 indice === seleccionada ? 'border-indigo-600' : 'border-transparent opacity-70 hover:opacity-100'
               }`}
             >

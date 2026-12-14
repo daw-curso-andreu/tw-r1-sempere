@@ -67,7 +67,8 @@ app/public/images/           Imágenes SVG de relleno de la galería
 
 ## Ampliaciones realizadas
 
-[ ... pendiente: se rellenará cuando se hagan las ampliaciones ... ]
+- **Contador de unidades** en `ProductInfo.jsx`: botones + y − con `useState` (de 1 a 10, con los botones desactivados en los límites) y total calculado según la cantidad.
+- **Transiciones** con `transition` y `duration-*` en enlaces, botones, miniaturas, filas de la tabla y tarjetas de opiniones.
 
 ## Uso de inteligencia artificial
 

@@ -21,7 +21,7 @@ function Header() {
         {/* Logo */}
         <a
           href="#inicio"
-          className="flex items-center gap-2 rounded text-xl font-bold tracking-tight hover:text-indigo-300 focus:outline-none focus:ring-2 focus:ring-indigo-400"
+          className="flex items-center gap-2 rounded text-xl font-bold tracking-tight transition duration-200 hover:text-indigo-300 focus:outline-none focus:ring-2 focus:ring-indigo-400"
         >
           <span
             aria-hidden="true"
@@ -38,7 +38,7 @@ function Header() {
             <li key={enlace.href}>
               <a
                 href={enlace.href}
-                className="rounded px-1 py-1 text-sm font-medium text-slate-200 hover:text-white hover:underline focus:outline-none focus:ring-2 focus:ring-indigo-400"
+                className="rounded px-1 py-1 text-sm font-medium text-slate-200 transition duration-200 hover:text-white hover:underline focus:outline-none focus:ring-2 focus:ring-indigo-400"
               >
                 {enlace.texto}
               </a>
@@ -53,7 +53,7 @@ function Header() {
           aria-label={abierto ? 'Cerrar menú' : 'Abrir menú'}
           aria-expanded={abierto}
           aria-controls="menu-movil"
-          className="rounded p-2 hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-400 md:hidden"
+          className="rounded p-2 transition duration-200 hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-400 md:hidden"
         >
           <svg
             className="h-6 w-6"
@@ -83,7 +83,7 @@ function Header() {
             <a
               href={enlace.href}
               onClick={() => setAbierto(false)}
-              className="block rounded px-2 py-2 text-slate-200 hover:bg-slate-800 hover:text-white focus:outline-none focus:ring-2 focus:ring-indigo-400"
+              className="block rounded px-2 py-2 text-slate-200 transition duration-200 hover:bg-slate-800 hover:text-white focus:outline-none focus:ring-2 focus:ring-indigo-400"
             >
               {enlace.texto}
             </a>
